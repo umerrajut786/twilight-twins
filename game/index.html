@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twilight Twins — a spot-the-difference game</title>
+<meta name="description" content="Six hand-painted twilight scenes, each with a twin that hides small changes. Spot them all before the light runs out.">
+<style>
+  html, body {
+    margin: 0; padding: 0; min-height: 100%;
+    background: #171430 radial-gradient(1200px 700px at 50% -10%, #35306e 0%, #171430 62%);
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #f2e9d8;
+  }
+  main {
+    min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 10px; padding: 14px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(1280px, 98vw);
+    height: auto;
+    aspect-ratio: 1280 / 800;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,220,160,.18);
+    background: #1d1a3e;
+    touch-action: manipulation;
+    outline: none;
+  }
+  canvas:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 3px #ffd76a; }
+  p.foot { margin: 0; font-size: 14px; letter-spacing: .04em; color: #b9b0d8; text-align: center; }
+  p.foot b { color: #ffd76a; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="800" tabindex="0"
+    aria-label="Twilight Twins spot-the-difference game. Click a difference on either panel, or use arrow keys and Enter."></canvas>
+  <p class="foot"><b>Twilight Twins</b> — click a difference on either twin · <b>H</b> hint · <b>L</b> lens · <b>P</b> pause · <b>M</b> mute</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
